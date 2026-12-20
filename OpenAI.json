@@ -1,0 +1,318 @@
+{
+  "OAI/Logic/Equiv/ApplyEq.lean": {
+    "original": "f62c1269c702a61e231a2f0eb07d9f03d6060a34263615dbe9bdeb2c9062eecd",
+    "compiled": "f62c1269c702a61e231a2f0eb07d9f03d6060a34263615dbe9bdeb2c9062eecd"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Base/Buy.lean": {
+    "original": "a68903d6c81942837e5b947550704e3b6096d7590856665706f1556fb751f61c",
+    "compiled": "a68903d6c81942837e5b947550704e3b6096d7590856665706f1556fb751f61c"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Balance.lean": {
+    "original": "4c3ff54813d0e86097d007bb235ea4d40ac75536f9a9cd5069f9c2719296699d",
+    "compiled": "4c3ff54813d0e86097d007bb235ea4d40ac75536f9a9cd5069f9c2719296699d"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Keys.lean": {
+    "original": "bc425bc3639e545761c92aae920f38a551c012a2c183cbf5c4840f6c086974d9",
+    "compiled": "bc425bc3639e545761c92aae920f38a551c012a2c183cbf5c4840f6c086974d9"
+  },
+  "OAI/NumberTheory/EllipticRank/Star/Power/Punch.lean": {
+    "original": "036eb1df78a4c4334954ae4b57cbe7b0654c0f6c1b3bfdf4dcd7c6df5d454adc",
+    "compiled": "036eb1df78a4c4334954ae4b57cbe7b0654c0f6c1b3bfdf4dcd7c6df5d454adc"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Basic.lean": {
+    "original": "7d17a8ee3a996275b26b0d2325033fc470276e915c68d6f63b47601ba1bd8bb0",
+    "compiled": "7d17a8ee3a996275b26b0d2325033fc470276e915c68d6f63b47601ba1bd8bb0"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean": {
+    "original": "c819e004d688de160f6afb5bd4e467566ee081adfcdf8bf09f7974544b30fbbf",
+    "compiled": "c819e004d688de160f6afb5bd4e467566ee081adfcdf8bf09f7974544b30fbbf"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Extract.lean": {
+    "original": "f689523827c58de6d2e15de527c1e2ffe6a606b7c9d9cd22997196a9bb4b3958",
+    "compiled": "f689523827c58de6d2e15de527c1e2ffe6a606b7c9d9cd22997196a9bb4b3958"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/IRes.lean": {
+    "original": "49e8c8305a28895deaa369774ac64fc078bab35372dc87c9667f5bf0173c0e51",
+    "compiled": "49e8c8305a28895deaa369774ac64fc078bab35372dc87c9667f5bf0173c0e51"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Soft.lean": {
+    "original": "4c830d4b1ea63d02d72e71b84eb01993990c444229d32ead562c9886928cdace",
+    "compiled": "4c830d4b1ea63d02d72e71b84eb01993990c444229d32ead562c9886928cdace"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Sum.lean": {
+    "original": "fa3cf059539e772f60a1be3d572fbbead48e678a98ae50ee664a6f04aa12174f",
+    "compiled": "fa3cf059539e772f60a1be3d572fbbead48e678a98ae50ee664a6f04aa12174f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Basic.lean": {
+    "original": "bc719f46d9a7e0c8ca4ccd3e7a0da69d971068baa92197699b1c1cdefd26418f",
+    "compiled": "bc719f46d9a7e0c8ca4ccd3e7a0da69d971068baa92197699b1c1cdefd26418f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Defs.lean": {
+    "original": "d5a7aff6b5c70569f32896c05a3886b421504feaa7e2c1f0ddb5f03f9b827298",
+    "compiled": "d5a7aff6b5c70569f32896c05a3886b421504feaa7e2c1f0ddb5f03f9b827298"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Expansion.lean": {
+    "original": "cbf90cb0513d94db9d6b659ca6d4c0e1afd3e5181bd30b6f257a1387caabf03f",
+    "compiled": "cbf90cb0513d94db9d6b659ca6d4c0e1afd3e5181bd30b6f257a1387caabf03f"
+  },
+  "OAI/NumberTheory/ExtendedRiemannHypothesis/Price/View/Push.lean": {
+    "original": "7b6c5a1dd625005320fcd6ce5c159f6354cf7ddd7df0ee8ec6c1627a85da19f0",
+    "compiled": "7b6c5a1dd625005320fcd6ce5c159f6354cf7ddd7df0ee8ec6c1627a85da19f0"
+  },
+  "OAI/NumberTheory/RankCircuits/Fan/Trim.lean": {
+    "original": "e6c61a28407e8cbfa13a6c433c80ee2f16dc4656445931fdb7a451cba704cf7e",
+    "compiled": "e6c61a28407e8cbfa13a6c433c80ee2f16dc4656445931fdb7a451cba704cf7e"
+  },
+  "OAI/NumberTheory/RankCircuits/MNP.lean": {
+    "original": "547fa485db7cdfd49a39b3b8f6e06aa730f279e83bbb2a8b3b4f69ac0df4be47",
+    "compiled": "547fa485db7cdfd49a39b3b8f6e06aa730f279e83bbb2a8b3b4f69ac0df4be47"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Additivity.lean": {
+    "original": "e9dcdc3f832f8af2e2b84c2eb85fcb211520a2fe7da6da9cb7c96def9ad147e5",
+    "compiled": "e9dcdc3f832f8af2e2b84c2eb85fcb211520a2fe7da6da9cb7c96def9ad147e5"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Approx.lean": {
+    "original": "a13e12cd9b58b3f66abc4fa488e12d9248bbd5725bddda129556f6b421af89ab",
+    "compiled": "a13e12cd9b58b3f66abc4fa488e12d9248bbd5725bddda129556f6b421af89ab"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Binary.lean": {
+    "original": "6ee4b2863cb01c1e8ad73b1770811d1152ab671dadd3e7c489e4ccb7f849a057",
+    "compiled": "6ee4b2863cb01c1e8ad73b1770811d1152ab671dadd3e7c489e4ccb7f849a057"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Calculus.lean": {
+    "original": "1740edd98de61c01b571b61ac0119064b58165776606777608a99a1b0841dd09",
+    "compiled": "1740edd98de61c01b571b61ac0119064b58165776606777608a99a1b0841dd09"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Comparison.lean": {
+    "original": "04458d8673316ab65db9133c03d34fc3c854065fc18b90dba9212acfe4206825",
+    "compiled": "04458d8673316ab65db9133c03d34fc3c854065fc18b90dba9212acfe4206825"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Cost.lean": {
+    "original": "7962f68f00d619067662b226453fad45ba46930d1607d2aba23d5791b79b3df1",
+    "compiled": "7962f68f00d619067662b226453fad45ba46930d1607d2aba23d5791b79b3df1"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Digits.lean": {
+    "original": "a4a0991b9493f064f6d3f2581203d54dcd68a716f14443e8e2a8c5d566005e6d",
+    "compiled": "a4a0991b9493f064f6d3f2581203d54dcd68a716f14443e8e2a8c5d566005e6d"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Expansion.lean": {
+    "original": "763311dc3d8a7c9c502c121ecd97fead4e54f0e42128dad0127053194a2041bc",
+    "compiled": "763311dc3d8a7c9c502c121ecd97fead4e54f0e42128dad0127053194a2041bc"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Mixture.lean": {
+    "original": "3a3b5e0c736ad6dde9e78a8853f1735b6e51db6e85a05cf224eeedf906efc5b9",
+    "compiled": "3a3b5e0c736ad6dde9e78a8853f1735b6e51db6e85a05cf224eeedf906efc5b9"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Normalization.lean": {
+    "original": "6b103f338bf5d09d243356ce1c3f75be29354e7b5694932905b7b7b3bfbca7ba",
+    "compiled": "6b103f338bf5d09d243356ce1c3f75be29354e7b5694932905b7b7b3bfbca7ba"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Rates.lean": {
+    "original": "530c3ed486244a29050a70afdf55f1f0d68cc3ed638e95932b52cb6ade346b26",
+    "compiled": "530c3ed486244a29050a70afdf55f1f0d68cc3ed638e95932b52cb6ade346b26"
+  },
+  "OAI/NumberTheory/RankCircuits/Modular/Separate.lean": {
+    "original": "ee1384c800451f7c54e2c27637df98c2c4c680f591c24523887540a8dd817bab",
+    "compiled": "ee1384c800451f7c54e2c27637df98c2c4c680f591c24523887540a8dd817bab"
+  },
+  "OAI/NumberTheory/RankCircuits/Ports.lean": {
+    "original": "395f10a5e0da875a6b25f85a4be10f4ffa381ea53d39192ed0fd29690f284f35",
+    "compiled": "395f10a5e0da875a6b25f85a4be10f4ffa381ea53d39192ed0fd29690f284f35"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Basic.lean": {
+    "original": "35398352d45fd55cc27166efb7ca713b4d87cdb0c4b1f9be04f6a530845c68a6",
+    "compiled": "35398352d45fd55cc27166efb7ca713b4d87cdb0c4b1f9be04f6a530845c68a6"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Block.lean": {
+    "original": "6ceb0857f04b91710420e6bfdd0bf4d6f8539208405eada48b711fdf7f1fffce",
+    "compiled": "6ceb0857f04b91710420e6bfdd0bf4d6f8539208405eada48b711fdf7f1fffce"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Bounds.lean": {
+    "original": "2f77dddb0187eba49544c8bd144b0cab489e07dd937278170bc033c21ebfa83e",
+    "compiled": "2f77dddb0187eba49544c8bd144b0cab489e07dd937278170bc033c21ebfa83e"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Crude.lean": {
+    "original": "04add750af173132fc708e4c7c4df43ac3a047668fc8d298e59a53affcf4576c",
+    "compiled": "04add750af173132fc708e4c7c4df43ac3a047668fc8d298e59a53affcf4576c"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Defs.lean": {
+    "original": "290117c288437a3d53b3206ca29c9e6892aba98ac6e97ce0e41c61f4fd0a961d",
+    "compiled": "290117c288437a3d53b3206ca29c9e6892aba98ac6e97ce0e41c61f4fd0a961d"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Diagonal.lean": {
+    "original": "213b496e2355be99a29b3892fe3e3770308514ba8a175ceb50f4f311def6ea5d",
+    "compiled": "213b496e2355be99a29b3892fe3e3770308514ba8a175ceb50f4f311def6ea5d"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Direct.lean": {
+    "original": "69ee064964c9ae4e73813520870640c4aa078920737633e94f02690528d80f36",
+    "compiled": "69ee064964c9ae4e73813520870640c4aa078920737633e94f02690528d80f36"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Nonarch.lean": {
+    "original": "7b071440033afd3739be9f86333e3f2b32a7f5b7f9b80685184da33863a7c4b3",
+    "compiled": "7b071440033afd3739be9f86333e3f2b32a7f5b7f9b80685184da33863a7c4b3"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Push.lean": {
+    "original": "091d84852ffbbd005bf40ce6c2e00e8b6112960489ce250955a244fbef71afb1",
+    "compiled": "091d84852ffbbd005bf40ce6c2e00e8b6112960489ce250955a244fbef71afb1"
+  },
+  "OAI/NumberTheory/RankCircuits/QPrice/Width.lean": {
+    "original": "f204b9439ae79bc91ed1cf44e73add2c6974695e041deae1e5b9d6a709d68d9a",
+    "compiled": "f204b9439ae79bc91ed1cf44e73add2c6974695e041deae1e5b9d6a709d68d9a"
+  },
+  "OAI/NumberTheory/Transcendence/Arith/Adelic/Defs.lean": {
+    "original": "2a2d3856732ab4af34ad8d29ae714b32a07840ec4f17312e1e5796f8174d9409",
+    "compiled": "2a2d3856732ab4af34ad8d29ae714b32a07840ec4f17312e1e5796f8174d9409"
+  },
+  "OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean": {
+    "original": "b65ad7b0d0d2e70a3ca3b509b42be906c24a6bdd585edf8fa6ae6543a3d88466",
+    "compiled": "b1ebb7deb6521d19e6cb04fd3b88c7c2126018c73e83da88013766724fd45b0c"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/CAT/Basic.lean": {
+    "original": "c5e1668ffccb640a4ac413d5b5f278389fae07002d79d0ac1613aec6cb484043",
+    "compiled": "c5e1668ffccb640a4ac413d5b5f278389fae07002d79d0ac1613aec6cb484043"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Signs.lean": {
+    "original": "d52fcd2d2555294c2082aaef01f8f8ef30bf85cdd0905290dc12b9cee1a0964d",
+    "compiled": "d52fcd2d2555294c2082aaef01f8f8ef30bf85cdd0905290dc12b9cee1a0964d"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean": {
+    "original": "f22f22dfc68bc1493ba64fa7b11b3e8c4699a2a60982f8d83942b84cb983bf77",
+    "compiled": "cdf62ef6a641581ff71964c9c24848dbd0bebda3a90ee8630ed6c0ed80eed9b3"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Composition.lean": {
+    "original": "f43e40b97ddc27e512e4e0d9da1aa2e8eebacd221b942ba2240745b76a77053f",
+    "compiled": "f43e40b97ddc27e512e4e0d9da1aa2e8eebacd221b942ba2240745b76a77053f"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Duality.lean": {
+    "original": "81d757d8887b5f03a9f6011a18ba480d4824d5ee7bcd94a04a6d7bd2423fe2cb",
+    "compiled": "81d757d8887b5f03a9f6011a18ba480d4824d5ee7bcd94a04a6d7bd2423fe2cb"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Labels.lean": {
+    "original": "b39fd75a7b03ea17d9d15e9c133af794b2fd38b43534bb7097721b43ff489147",
+    "compiled": "b39fd75a7b03ea17d9d15e9c133af794b2fd38b43534bb7097721b43ff489147"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Mask.lean": {
+    "original": "64c5799cf30e9ecb975d3aad89ddfadb7b321001e3c9a80366e0f3510500ac5d",
+    "compiled": "64c5799cf30e9ecb975d3aad89ddfadb7b321001e3c9a80366e0f3510500ac5d"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean": {
+    "original": "4f817f79ac6e09c950f4e43c017994f4be1c1ab34f50971cc403103724b99269",
+    "compiled": "4f817f79ac6e09c950f4e43c017994f4be1c1ab34f50971cc403103724b99269"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean": {
+    "original": "2ac249e1cdb51833d25250e9fb88eab3b42ce091a2b920bc52d9ec87ead9b25c",
+    "compiled": "2956bc0c0ed1cbab2f971cf55f0b8bc633f59eb73a714260986c51de919a4a94"
+  },
+  "OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Eigenvector.lean": {
+    "original": "0b0ebb0a579d1b516124ea786a4bba10284fad0dd8e86b31d2641863946205df",
+    "compiled": "0b0ebb0a579d1b516124ea786a4bba10284fad0dd8e86b31d2641863946205df"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Flat/Defs.lean": {
+    "original": "5918e122121269be3ad83a75bda3e2c1acb7798f4c218aee3e49bdf410d16d0b",
+    "compiled": "5918e122121269be3ad83a75bda3e2c1acb7798f4c218aee3e49bdf410d16d0b"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Flat/Profile.lean": {
+    "original": "34d295cf42adc411fd9f3239376d3c6463df150c112b46009748151882e0764e",
+    "compiled": "34d295cf42adc411fd9f3239376d3c6463df150c112b46009748151882e0764e"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout/Basic.lean": {
+    "original": "b86a4592464045caafb8de0cd65b261d0854d8e51e3b468b2d1226d73544eb41",
+    "compiled": "b86a4592464045caafb8de0cd65b261d0854d8e51e3b468b2d1226d73544eb41"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout/Restrictions.lean": {
+    "original": "8846b1230e93e9fc666d9db996cf1ae3cc88c342a9633dc6e214f8afdde91770",
+    "compiled": "8846b1230e93e9fc666d9db996cf1ae3cc88c342a9633dc6e214f8afdde91770"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Layout.lean": {
+    "original": "8499f180811603441190678bd2cb3c2ae12504a08bc096df07ed4b53f96e088c",
+    "compiled": "8499f180811603441190678bd2cb3c2ae12504a08bc096df07ed4b53f96e088c"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Basic.lean": {
+    "original": "1f9b9647f2da0e38571ef746f15b65c5293042ad23ce57985f586410af835adc",
+    "compiled": "1f9b9647f2da0e38571ef746f15b65c5293042ad23ce57985f586410af835adc"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Power.lean": {
+    "original": "5929e3e64c51d472bebd7c2741c474dc2c1ac76918d5fef3e14809a06741e0a4",
+    "compiled": "5929e3e64c51d472bebd7c2741c474dc2c1ac76918d5fef3e14809a06741e0a4"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price/Sums.lean": {
+    "original": "2c4de3c33059cacf22ebe4ea7db1cccd7ed2a321c54d027a17fec9c1f83488aa",
+    "compiled": "2c4de3c33059cacf22ebe4ea7db1cccd7ed2a321c54d027a17fec9c1f83488aa"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Price.lean": {
+    "original": "633dfe06fc9207a9b1aae00351a818086b5747fe445a4d70e99c6c9af4602e3f",
+    "compiled": "633dfe06fc9207a9b1aae00351a818086b5747fe445a4d70e99c6c9af4602e3f"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/SensorTwo/FlatSpec.lean": {
+    "original": "a52c16a67f342b4f8e2bf17254715de37b7703af58b073b68d75d0e5b2cc0b4e",
+    "compiled": "a52c16a67f342b4f8e2bf17254715de37b7703af58b073b68d75d0e5b2cc0b4e"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Spec.lean": {
+    "original": "1b8c4104b9b0745642a306b69069f38026b5aa04cd3632a7c22125e5560b85f4",
+    "compiled": "1b8c4104b9b0745642a306b69069f38026b5aa04cd3632a7c22125e5560b85f4"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/Tropical/Separation.lean": {
+    "original": "84fac79a665747584fbbc96915a4e308a4470a61e3b0416c7dd957c432632118",
+    "compiled": "84fac79a665747584fbbc96915a4e308a4470a61e3b0416c7dd957c432632118"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/WireGeometry/Defs.lean": {
+    "original": "b59f9494b0ee23059bf39708b00126ee5e3c07771d8ad4ba3507617a9bb9e5d9",
+    "compiled": "b59f9494b0ee23059bf39708b00126ee5e3c07771d8ad4ba3507617a9bb9e5d9"
+  },
+  "OAI/NumberTheory/Transcendence/Tensor/WireGeometry/LogPrice.lean": {
+    "original": "8b43f5e69c0b6d874d35148040f0a0c2594dd738008fbb8294d8f35b6c3129b4",
+    "compiled": "8b43f5e69c0b6d874d35148040f0a0c2594dd738008fbb8294d8f35b6c3129b4"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Basic.lean": {
+    "original": "096c5a41bb5b8c41dc80188cdbcc407543a3d061bc0a9671c561de991092b9d0",
+    "compiled": "096c5a41bb5b8c41dc80188cdbcc407543a3d061bc0a9671c561de991092b9d0"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Blocks.lean": {
+    "original": "dbec1d8b451e325460864f121e7ce64031524620d022151575537457898250ca",
+    "compiled": "dbec1d8b451e325460864f121e7ce64031524620d022151575537457898250ca"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Coordinates.lean": {
+    "original": "654e571b69f56934183fd9d4181e252eca5feb4b07d0d825d4ec36bd5f82a7d6",
+    "compiled": "654e571b69f56934183fd9d4181e252eca5feb4b07d0d825d4ec36bd5f82a7d6"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/DirectSum.lean": {
+    "original": "27a09f075ab935cbd2614b6b6773d88f6bbf30bb7872a3b996d4a4bd71b4ff1d",
+    "compiled": "27a09f075ab935cbd2614b6b6773d88f6bbf30bb7872a3b996d4a4bd71b4ff1d"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/FullWidth.lean": {
+    "original": "565a4abc8cab12e2b6bf50b5afa69d0290e2d49fae2196fa1efad01d146bc5c6",
+    "compiled": "565a4abc8cab12e2b6bf50b5afa69d0290e2d49fae2196fa1efad01d146bc5c6"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Layout.lean": {
+    "original": "17074983934f321cf50f51dc93aa82703e5008b48fd8ea73aca1f9543f1836e2",
+    "compiled": "17074983934f321cf50f51dc93aa82703e5008b48fd8ea73aca1f9543f1836e2"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Modular.lean": {
+    "original": "2131d36570a835e00657bcbe8d6474eeebc15b2c4e794439b9c4e1cb44162340",
+    "compiled": "2131d36570a835e00657bcbe8d6474eeebc15b2c4e794439b9c4e1cb44162340"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Rank.lean": {
+    "original": "a73f9af26e77c92dea07ae5b6db6fa021a07dfcbd220dd94d156a458665834f2",
+    "compiled": "a73f9af26e77c92dea07ae5b6db6fa021a07dfcbd220dd94d156a458665834f2"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Semiring.lean": {
+    "original": "95d6a293b01a69a67d88f13287cce2bd5bd63dea451bc4d6acee91c96a298b1a",
+    "compiled": "95d6a293b01a69a67d88f13287cce2bd5bd63dea451bc4d6acee91c96a298b1a"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Space.lean": {
+    "original": "d2f36e1842c67cd47e3b5861b8142138e702e1dd05264d2962ae93355c1b303c",
+    "compiled": "d2f36e1842c67cd47e3b5861b8142138e702e1dd05264d2962ae93355c1b303c"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Spectrum.lean": {
+    "original": "630ec70b9fb0e095b45b7a5da23c971ec30aba1366af2b8a48a85a5180bd269a",
+    "compiled": "630ec70b9fb0e095b45b7a5da23c971ec30aba1366af2b8a48a85a5180bd269a"
+  },
+  "OAI/NumberTheory/Transcendence/TensorRate/Support.lean": {
+    "original": "3c8021ad38914e7ba65c53aa8b4c1f701627b3549ab14afa992031aaeca719ed",
+    "compiled": "3c8021ad38914e7ba65c53aa8b4c1f701627b3549ab14afa992031aaeca719ed"
+  },
+  "LICENSE": {
+    "original": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "compiled": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}

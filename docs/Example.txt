@@ -1,0 +1,6 @@
+q=2 D=3 all 144 active coefficients of one-site changes vanish
+q=3 D=7 all 1344 active coefficients of one-site changes vanish
+q=4 D=15 all 11520 active coefficients of one-site changes vanish
+q=5 D=25 all 76800 active coefficients of one-site changes vanish
+q=6 D=36 all 442368 active coefficients of one-site changes vanish
+Verified 65637 radix reconstructions, including exact endpoints. Direct restriction verified.

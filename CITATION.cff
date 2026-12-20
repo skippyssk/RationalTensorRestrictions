@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the specific version of this partial result."
+title: "Rational tensor restrictions. Partial results on Eto’s Question 4.7"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: Gehring
+    given-names: David
+date-released: 2026-12-20
+license: Apache-2.0
+repository-code: "https://github.com/skippyssk/RationalTensorRestrictions"
+url: "https://github.com/skippyssk/RationalTensorRestrictions/releases/tag/v0.1.0"

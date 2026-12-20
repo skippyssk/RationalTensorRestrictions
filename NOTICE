@@ -1,0 +1,45 @@
+abc, Riemann, Vojta and related theorems, in Lean 4
+Copyright 2026 Anthropic, PBC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a rewriting of the public Lean proof in the release of Alpöge et al. (https://math.mit.edu/~drew/alpoge-anon-claude/).
+The definitions in src/Definitions and the statements of the stronger forms in src/Theorems are adapted, with
+changes, from the statement files of that release, and lakefile.toml is adapted from it. The other Lean files were
+written with that release's proofs as a guide.
+The material from the release is included under Apache 2.0.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+mhuisi).
+
+Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+(copyright the Mathlib authors, Apache License, Version 2.0).
+See ATTRIBUTION.md.
+
+ 
+This research release also uses OpenAI/math, Lean sources under Apache-2.0,
+commit 25d68c071b4859f800ddbe07a3d51f37830104d2. OpenAI.zip contains the
+unmodified subset and upstream license. Compatibility.diff records our
+Lean 4.36.0 adaptations to three files, applied only during a build.
+PacketStatement.lean adapts the layout and packet formulations from
+OAI.NumberTheory.Transcendence.Tensor and Schanuel.TensorPrice.
+ActualBuy adapts the context argument from EllipticRank.Star.Base.Bursa.
+
+The new comparison and verification code is AI-generated with OpenAI Codex,
+December 2026. It is offered under the Apache License, Version 2.0. Neither
+upstream project has reviewed or endorsed this work.
+
+Rational tensor restrictions, v0.1.0, 20 December 2026
+David Gehring, project lead and responsible maintainer.
+
+This release addresses Tokuhiro Eto, The Integers We Thought We Knew,
+v1, Question 4.7. It includes the earlier tensor bridge and 28 local
+modules of BlockedTensorComparison. OpenAI Codex, the collaborating
+Astra session and delegated agents generated the formalization, checks
+and exposition. The Sernau attribution above refers to the upstream
+ATTRIBUTION.md linked in Attribution.md. See that file for the source
+pins, credits and changes to the distribution.

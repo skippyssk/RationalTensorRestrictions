@@ -1,0 +1,4 @@
+# Match the digests of the checked proof sources across operating systems.
+* -text
+*.zip binary
+*.tsv text eol=lf

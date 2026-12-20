@@ -1,0 +1,93 @@
+import FibreGap
+
+/-! # Local restrictions at primes
+
+This file audits all declarations in the twelve local modules.
+The unrestricted comparison question remains open.
+-/
+
+#print axioms Eto.Fibres.O
+#print axioms Eto.Fibres.descend
+#print axioms Eto.Fibres.Close
+#print axioms Eto.Fibres.blend
+#print axioms Eto.Fibres.expand
+#print axioms Eto.Fibres.blend_dvd
+#print axioms Eto.Fibres.blend_cast
+#print axioms Eto.Fibres.weighted
+#print axioms Eto.Fibres.truncate
+#print axioms Eto.Fibres.Covers
+#print axioms Eto.Fibres.Shared
+#print axioms Eto.Fibres.Across
+#print axioms Eto.Fibres.cover_dvd
+#print axioms Eto.Fibres.joint_dvd
+#print axioms Eto.Fibres.shared_test
+#print axioms Eto.Fibres.Fixed
+#print axioms Eto.Fibres.across_of_mod
+#print axioms Eto.Fibres.common_cap
+#print axioms Eto.Fibres.fixed_of_span
+#print axioms Eto.Fibres.bounded_of_across
+#print axioms Eto.Fibres.full_of_fixed
+#print axioms Eto.Fibres.dyadic_iff_across
+#print axioms Eto.Fibres.exact_iff_fixed
+#print axioms Eto.Fibres.change_order
+#print axioms Eto.Fibres.target
+#print axioms Eto.Fibres.Direct
+#print axioms Eto.Fibres.flatten
+#print axioms Eto.Fibres.flat_pull
+#print axioms Eto.Fibres.batch_direct
+#print axioms Eto.Fibres.short_cover
+#print axioms Eto.Fibres.shared_from_direct
+#print axioms Eto.Fibres.Menu
+#print axioms Eto.Fibres.Accumulating
+#print axioms Eto.Fibres.Uniform
+#print axioms Eto.Fibres.powers
+#print axioms Eto.Fibres.ceiling_price
+#print axioms Eto.Fibres.height_target
+#print axioms Eto.Fibres.raise_direct
+#print axioms Eto.Fibres.from_menu
+#print axioms Eto.Fibres.across_of_accumulating
+#print axioms Eto.Fibres.fixed_of_uniform
+#print axioms Eto.Fibres.all_direct
+#print axioms Eto.Fibres.uniform_of_exact
+#print axioms Eto.Fibres.dyadic_of_accumulating
+#print axioms Eto.Fibres.exact_iff_uniform
+#print axioms Eto.Fibres.separating_pair
+#print axioms Eto.Fibres.Site
+#print axioms Eto.Fibres.Over
+#print axioms Eto.Fibres.direct_of_residue
+#print axioms Eto.Fibres.clear
+#print axioms Eto.Fibres.reduce_solution
+#print axioms Eto.Fibres.Recurs
+#print axioms Eto.Fibres.EventuallyAll
+#print axioms Eto.Fibres.recurs_of_all
+#print axioms Eto.Fibres.uniform_of_recurs
+#print axioms Eto.Fibres.all_of_exact
+#print axioms Eto.Fibres.exact_iff_recurs
+#print axioms Eto.Fibres.exact_iff_almost_all
+#print axioms Eto.Fibres.separating_of_failure
+#print axioms Eto.Fibres.ManyPrimes
+#print axioms Eto.Fibres.mass
+#print axioms Eto.Fibres.accumulating_of_primes
+#print axioms Eto.Fibres.dyadic_of_prime_sum
+#print axioms Eto.Fibres.primes_separate
+#print axioms Eto.Fibres.bits
+#print axioms Eto.Fibres.column
+#print axioms Eto.Fibres.Reads
+#print axioms Eto.Fibres.lift_reader
+#print axioms Eto.Fibres.direct_reader
+#print axioms Eto.Fibres.unscaled_iff
+#print axioms Eto.Fibres.read_two
+#print axioms Eto.Fibres.Windows
+#print axioms Eto.Fibres.Unlimited
+#print axioms Eto.Fibres.window_of_uniform_mod
+#print axioms Eto.Fibres.reader_mod
+#print axioms Eto.Fibres.across_of_windows
+#print axioms Eto.Fibres.fixed_of_unlimited
+#print axioms Eto.Fibres.unlimited_of_exact
+#print axioms Eto.Fibres.dyadic_iff_windows
+#print axioms Eto.Fibres.exact_iff_unlimited
+#print axioms Eto.Fibres.window_gap
+#print axioms Eto.Fibres.bound_reader
+#print axioms Eto.Fibres.finite_windows
+#print axioms Eto.Fibres.separation_iff
+#print axioms Eto.Fibres.remove_multiplier
